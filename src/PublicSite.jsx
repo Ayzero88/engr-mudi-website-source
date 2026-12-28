@@ -116,6 +116,85 @@ export default function PublicSite({ content, theme, onToggleTheme }) {
               <span className="chip" key={t.id}>{t.label}</span>
             ))}
           </div>
+          <p>You can also learn any software language on my stack.</p>
+          {coaching.note && <p className="note-box">{coaching.note}</p>}
+          <div className="grid">
+            {coachingPhotos.map((ph) => (
+              <figure className="photo" key={ph.id}>
+                <img src={ph.image_url} alt={ph.caption || 'Coaching photo'} />
+                {ph.caption && <figcaption>{ph.caption}</figcaption>}
+              </figure>
+            ))}
+          </div>
+        </section>
+
+        <section className="section" id="books">
+          <h2>Books</h2>
+          <div className="grid">
+            {books.map((b) => (
+              <article className="card" key={b.id}>
+                <h3>{b.title}</h3>
+                <p>{b.description}</p>
+                <p className="price">{b.price_label}</p>
+                {b.coming_soon ? (
+                  <p><span className="badge soon">COMING SOON</span></p>
+                ) : (
+                  <p className="buy-row">
+                    {b.selar_url && (
+                      <a className="btn" href={b.selar_url} target="_blank" rel="noreferrer">Buy on Selar</a>
+                    )}
+                    {b.paystack_url && (
+                      <a className="btn secondary" href={b.paystack_url} target="_blank" rel="noreferrer">Buy on Paystack</a>
+                    )}
+                  </p>
+                )}
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="section" id="hire">
+          <h2>Hire us</h2>
+          <p>{hire.body.replace(/\s*We also tutor the following:\s*$/, '')}</p>
+          <div className="grid">
+            <article className="card">
+              <img className="project-img" src="/assets/passport-service.svg" alt="Passport application assistance in Lagos" />
+              <h3>Passport Application Assistance</h3>
+              <p>Fresh passport and renewal assistance in Lagos. We help you check your documents, fill the form correctly and book your appointment, so you avoid mistakes that cause delays.</p>
+              <p>Official Nigeria Immigration Service fee is paid by you on the NIS portal. Our service fee is separate. Enquire on WhatsApp. No faster or approval guarantee.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178" target="_blank" rel="noreferrer">Enquire on WhatsApp 08134882178</a>
+              </p>
+            </article>
+            <article className="card">
+              <div className="service-gallery" aria-label="Weighing scales and weighbridge gallery">
+                <figure><img src="/assets/platform-scale.svg" alt="Platform weighing scale" /><figcaption>Platform scale</figcaption></figure>
+                <figure><img src="/assets/tabletop-scale.svg" alt="Tabletop weighing scale" /><figcaption>Tabletop scale</figcaption></figure>
+                <figure><img src="/assets/truck-weighbridge.svg" alt="Truck on a weighbridge" /><figcaption>Truck weighbridge</figcaption></figure>
+              </div>
+              <h3>Weighing Scales &amp; Weighbridges</h3>
+              <p>Need a good, reliable weighing scale or weighbridge for your business? We help with supply and installation of platform scales, tabletop scales and truck weighbridges.</p>
+              <p>We also offer repair and calibration, backed by hands-on experience at Avery Nigeria Limited, where this is the work we do.</p>
+              <p>Price depends on the equipment and your site. Enquire on WhatsApp.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178" target="_blank" rel="noreferrer">Enquire on WhatsApp 08134882178</a>
+              </p>
+            </article>
+            <article className="card">
+              <div className="service-gallery" aria-label="Marking and coding machines gallery">
+                <figure><img src="/assets/ec-jet-handheld.svg" alt="EC-JET handheld marking printer" /><figcaption>EC-JET handheld printer</figcaption></figure>
+                <figure><img src="/assets/ec-jet-2000.svg" alt="EC-JET2000 industrial marking machine" /><figcaption>EC-JET2000 marking machine</figcaption></figure>
+              </div>
+              <h3>Marking &amp; Coding Machines</h3>
+              <p>Marking machines for your products and packaging, from handheld printers to industrial coding machines for date, batch and product marking.</p>
+              <p>We help you choose the right machine for your production line, backed by hands-on experience at Avery Nigeria Limited.</p>
+              <p>Price depends on the machine you need. Enquire on WhatsApp.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178" target="_blank" rel="noreferrer">Enquire on WhatsApp 08134882178</a>
+              </p>
+            </article>
+          </div>
+          <h3>Coaching</h3>
           <div className="grid coaching-grid">
             <article className="card coaching-card">
               <div className="coaching-icon" aria-hidden="true">✦</div>
@@ -163,89 +242,6 @@ export default function PublicSite({ content, theme, onToggleTheme }) {
               <p>Build and deploy decentralized apps with Motoko and Internet Computer canisters.</p>
               <p className="buy-row">
                 <a className="btn" href="https://wa.me/2348134882178?text=Hello%2C%20I%20want%20to%20enquire%20about%20Internet%20Computer%20App%20Development%20coaching" target="_blank" rel="noreferrer">Enquire on WhatsApp</a>
-              </p>
-            </article>
-          </div>
-          <p>You can also learn any software language on my stack.</p>
-          {coaching.note && <p className="note-box">{coaching.note}</p>}
-          <div className="grid">
-            {coachingPhotos.map((ph) => (
-              <figure className="photo" key={ph.id}>
-                <img src={ph.image_url} alt={ph.caption || 'Coaching photo'} />
-                {ph.caption && <figcaption>{ph.caption}</figcaption>}
-              </figure>
-            ))}
-          </div>
-        </section>
-
-        <section className="section" id="books">
-          <h2>Books</h2>
-          <div className="grid">
-            {books.map((b) => (
-              <article className="card" key={b.id}>
-                <h3>{b.title}</h3>
-                <p>{b.description}</p>
-                <p className="price">{b.price_label}</p>
-                {b.coming_soon ? (
-                  <p><span className="badge soon">COMING SOON</span></p>
-                ) : (
-                  <p className="buy-row">
-                    {b.selar_url && (
-                      <a className="btn" href={b.selar_url} target="_blank" rel="noreferrer">Buy on Selar</a>
-                    )}
-                    {b.paystack_url && (
-                      <a className="btn secondary" href={b.paystack_url} target="_blank" rel="noreferrer">Buy on Paystack</a>
-                    )}
-                  </p>
-                )}
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="section" id="hire">
-          <h2>Hire us</h2>
-          <p>{hire.body}</p>
-          <ul>
-            {services.map((s) => (
-              <li key={s.id}>{s.label}</li>
-            ))}
-          </ul>
-          <div className="grid">
-            <article className="card">
-              <img className="project-img" src="/assets/passport-service.svg" alt="Passport application assistance in Lagos" />
-              <h3>Passport Application Assistance</h3>
-              <p>Fresh passport and renewal assistance in Lagos. We help you check your documents, fill the form correctly and book your appointment, so you avoid mistakes that cause delays.</p>
-              <p>Official Nigeria Immigration Service fee is paid by you on the NIS portal. Our service fee is separate. Enquire on WhatsApp. No faster or approval guarantee.</p>
-              <p className="buy-row">
-                <a className="btn" href="https://wa.me/2348134882178" target="_blank" rel="noreferrer">Enquire on WhatsApp 08134882178</a>
-              </p>
-            </article>
-            <article className="card">
-              <div className="service-gallery" aria-label="Weighing scales and weighbridge gallery">
-                <figure><img src="/assets/platform-scale.svg" alt="Platform weighing scale" /><figcaption>Platform scale</figcaption></figure>
-                <figure><img src="/assets/tabletop-scale.svg" alt="Tabletop weighing scale" /><figcaption>Tabletop scale</figcaption></figure>
-                <figure><img src="/assets/truck-weighbridge.svg" alt="Truck on a weighbridge" /><figcaption>Truck weighbridge</figcaption></figure>
-              </div>
-              <h3>Weighing Scales &amp; Weighbridges</h3>
-              <p>Need a good, reliable weighing scale or weighbridge for your business? We help with supply and installation of platform scales, tabletop scales and truck weighbridges.</p>
-              <p>We also offer repair and calibration, backed by hands-on experience at Avery Nigeria Limited, where this is the work we do.</p>
-              <p>Price depends on the equipment and your site. Enquire on WhatsApp.</p>
-              <p className="buy-row">
-                <a className="btn" href="https://wa.me/2348134882178" target="_blank" rel="noreferrer">Enquire on WhatsApp 08134882178</a>
-              </p>
-            </article>
-            <article className="card">
-              <div className="service-gallery" aria-label="Marking and coding machines gallery">
-                <figure><img src="/assets/ec-jet-handheld.svg" alt="EC-JET handheld marking printer" /><figcaption>EC-JET handheld printer</figcaption></figure>
-                <figure><img src="/assets/ec-jet-2000.svg" alt="EC-JET2000 industrial marking machine" /><figcaption>EC-JET2000 marking machine</figcaption></figure>
-              </div>
-              <h3>Marking &amp; Coding Machines</h3>
-              <p>Marking machines for your products and packaging, from handheld printers to industrial coding machines for date, batch and product marking.</p>
-              <p>We help you choose the right machine for your production line, backed by hands-on experience at Avery Nigeria Limited.</p>
-              <p>Price depends on the machine you need. Enquire on WhatsApp.</p>
-              <p className="buy-row">
-                <a className="btn" href="https://wa.me/2348134882178" target="_blank" rel="noreferrer">Enquire on WhatsApp 08134882178</a>
               </p>
             </article>
           </div>
