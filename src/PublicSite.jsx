@@ -116,6 +116,56 @@ export default function PublicSite({ content, theme, onToggleTheme }) {
               <span className="chip" key={t.id}>{t.label}</span>
             ))}
           </div>
+          <div className="grid coaching-grid">
+            <article className="card coaching-card">
+              <div className="coaching-icon" aria-hidden="true">✦</div>
+              <h3>AI to Build Things</h3>
+              <p>Learn how to use AI to plan, code, test and ship real projects, step by step.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178?text=Hello%2C%20I%20want%20to%20enquire%20about%20AI%20coaching" target="_blank" rel="noreferrer">Enquire on WhatsApp</a>
+              </p>
+            </article>
+            <article className="card coaching-card">
+              <div className="coaching-icon" aria-hidden="true">◈</div>
+              <h3>Front-End Development</h3>
+              <p>Build clean, responsive websites with HTML, CSS, JavaScript and React.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178?text=Hello%2C%20I%20want%20to%20enquire%20about%20Front-End%20Development%20coaching" target="_blank" rel="noreferrer">Enquire on WhatsApp</a>
+              </p>
+            </article>
+            <article className="card coaching-card">
+              <div className="coaching-icon" aria-hidden="true">⬢</div>
+              <h3>Back-End Development</h3>
+              <p>Build APIs, databases and secure servers that power real applications.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178?text=Hello%2C%20I%20want%20to%20enquire%20about%20Back-End%20Development%20coaching" target="_blank" rel="noreferrer">Enquire on WhatsApp</a>
+              </p>
+            </article>
+            <article className="card coaching-card">
+              <div className="coaching-icon" aria-hidden="true">▣</div>
+              <h3>Mobile Development</h3>
+              <p>Build Android and iOS apps with Flutter from one codebase.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178?text=Hello%2C%20I%20want%20to%20enquire%20about%20Mobile%20Development%20coaching" target="_blank" rel="noreferrer">Enquire on WhatsApp</a>
+              </p>
+            </article>
+            <article className="card coaching-card">
+              <div className="coaching-icon" aria-hidden="true">◎</div>
+              <h3>Machine Learning</h3>
+              <p>Use Python and data to train, test and deploy practical machine learning models.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178?text=Hello%2C%20I%20want%20to%20enquire%20about%20Machine%20Learning%20coaching" target="_blank" rel="noreferrer">Enquire on WhatsApp</a>
+              </p>
+            </article>
+            <article className="card coaching-card">
+              <div className="coaching-icon" aria-hidden="true">∞</div>
+              <h3>Internet Computer App Development</h3>
+              <p>Build and deploy decentralized apps with Motoko and Internet Computer canisters.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178?text=Hello%2C%20I%20want%20to%20enquire%20about%20Internet%20Computer%20App%20Development%20coaching" target="_blank" rel="noreferrer">Enquire on WhatsApp</a>
+              </p>
+            </article>
+          </div>
           <p>You can also learn any software language on my stack.</p>
           {coaching.note && <p className="note-box">{coaching.note}</p>}
           <div className="grid">

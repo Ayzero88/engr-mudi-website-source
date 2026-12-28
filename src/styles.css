@@ -307,3 +307,11 @@ a { color: #fbbf24; }
 .service-gallery img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #f8fafc; border-radius: 8px; display: block; padding: 10px; box-sizing: border-box; }
 .service-gallery figcaption { color: #94a3b8; font-size: 13px; margin-top: 6px; }
 .page.light .service-gallery figcaption { color: #64748b; }
+
+/* Coaching service cards */
+.coaching-grid { margin-top: 20px; }
+.coaching-card { display: flex; flex-direction: column; }
+.coaching-card p { flex: 1; }
+.coaching-card .buy-row { flex: 0; margin-bottom: 0; }
+.coaching-icon { width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 700; color: #fbbf24; background: rgba(251, 191, 36, 0.14); border: 1px solid rgba(251, 191, 36, 0.4); margin-bottom: 14px; }
+.page.light .coaching-icon { color: #b45309; background: #fef3c7; border-color: #f59e0b; }
