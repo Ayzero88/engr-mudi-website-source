@@ -161,6 +161,17 @@ export default function PublicSite({ content, theme, onToggleTheme }) {
               <li key={s.id}>{s.label}</li>
             ))}
           </ul>
+          <div className="grid">
+            <article className="card">
+              <img className="project-img" src="/assets/passport-service.svg" alt="Passport application assistance in Lagos" />
+              <h3>Passport Application Assistance</h3>
+              <p>Fresh passport and renewal assistance in Lagos. We help you check your documents, fill the form correctly and book your appointment, so you avoid mistakes that cause delays.</p>
+              <p>Official Nigeria Immigration Service fee is paid by you on the NIS portal. Our service fee is separate. Enquire on WhatsApp. No faster or approval guarantee.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178" target="_blank" rel="noreferrer">Enquire on WhatsApp 08134882178</a>
+              </p>
+            </article>
+          </div>
           <h3 className="contact-title">Contact</h3>
           <p className="buy-row">
             {socialLinks.map((l) => {
