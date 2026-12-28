@@ -300,3 +300,10 @@ a { color: #fbbf24; }
 .read-btn { display: inline-flex; align-items: center; gap: 8px; }
 .buy-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 .read-error { color: #fca5a5; font-size: 15px; }
+
+/* Service card gallery: swipeable product photos, contain so nothing crops */
+.service-gallery { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+.service-gallery figure { margin: 0; flex: 0 0 82%; scroll-snap-align: start; }
+.service-gallery img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #f8fafc; border-radius: 8px; display: block; padding: 10px; box-sizing: border-box; }
+.service-gallery figcaption { color: #94a3b8; font-size: 13px; margin-top: 6px; }
+.page.light .service-gallery figcaption { color: #64748b; }

@@ -171,6 +171,33 @@ export default function PublicSite({ content, theme, onToggleTheme }) {
                 <a className="btn" href="https://wa.me/2348134882178" target="_blank" rel="noreferrer">Enquire on WhatsApp 08134882178</a>
               </p>
             </article>
+            <article className="card">
+              <div className="service-gallery" aria-label="Weighing scales and weighbridge gallery">
+                <figure><img src="/assets/platform-scale.svg" alt="Platform weighing scale" /><figcaption>Platform scale</figcaption></figure>
+                <figure><img src="/assets/tabletop-scale.svg" alt="Tabletop weighing scale" /><figcaption>Tabletop scale</figcaption></figure>
+                <figure><img src="/assets/truck-weighbridge.svg" alt="Truck on a weighbridge" /><figcaption>Truck weighbridge</figcaption></figure>
+              </div>
+              <h3>Weighing Scales &amp; Weighbridges</h3>
+              <p>Need a good, reliable weighing scale or weighbridge for your business? We help with supply and installation of platform scales, tabletop scales and truck weighbridges.</p>
+              <p>We also offer repair and calibration, backed by hands-on experience at Avery Nigeria Limited, where this is the work we do.</p>
+              <p>Price depends on the equipment and your site. Enquire on WhatsApp.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178" target="_blank" rel="noreferrer">Enquire on WhatsApp 08134882178</a>
+              </p>
+            </article>
+            <article className="card">
+              <div className="service-gallery" aria-label="Marking and coding machines gallery">
+                <figure><img src="/assets/ec-jet-handheld.svg" alt="EC-JET handheld marking printer" /><figcaption>EC-JET handheld printer</figcaption></figure>
+                <figure><img src="/assets/ec-jet-2000.svg" alt="EC-JET2000 industrial marking machine" /><figcaption>EC-JET2000 marking machine</figcaption></figure>
+              </div>
+              <h3>Marking &amp; Coding Machines</h3>
+              <p>Marking machines for your products and packaging, from handheld printers to industrial coding machines for date, batch and product marking.</p>
+              <p>We help you choose the right machine for your production line, backed by hands-on experience at Avery Nigeria Limited.</p>
+              <p>Price depends on the machine you need. Enquire on WhatsApp.</p>
+              <p className="buy-row">
+                <a className="btn" href="https://wa.me/2348134882178" target="_blank" rel="noreferrer">Enquire on WhatsApp 08134882178</a>
+              </p>
+            </article>
           </div>
           <h3 className="contact-title">Contact</h3>
           <p className="buy-row">
