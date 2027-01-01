@@ -330,3 +330,16 @@ html, body { overflow-x: clip; }
   .header-inner { padding: 14px 4px; }
   .section { padding: 22px 16px; }
 }
+
+/* YouTube advert cards */
+.youtube-advert{display:flex;gap:20px;align-items:center;margin:26px 0;padding:24px;border-radius:18px;background:linear-gradient(135deg,#1e293b,#111827);border:1px solid rgba(251,191,36,.45);box-shadow:0 18px 40px rgba(0,0,0,.25);min-width:0}
+.youtube-advert-icon{flex:0 0 76px;width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#dc2626;color:#fff;font-size:30px;box-shadow:0 10px 24px rgba(220,38,38,.35)}
+.youtube-advert-copy{min-width:0}.youtube-advert-copy h2{margin:2px 0 8px;color:#fff;font-size:34px;line-height:1.1}
+.youtube-advert-copy p{color:#cbd5e1;margin:0 0 14px}.youtube-advert-kicker{color:#fbbf24!important;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin-bottom:4px!important}
+.youtube-advert-btn{background:#dc2626!important;color:#fff!important}
+.kids-advert{background:linear-gradient(135deg,#312e81,#831843);border-color:rgba(244,114,182,.55)}
+.kids-icon{background:#f59e0b;box-shadow:0 10px 24px rgba(245,158,11,.35)}
+.kids-advert .youtube-advert-kicker{color:#fbcfe8!important}.kids-advert-btn{background:#ec4899!important;color:#fff!important}
+.page.light .youtube-advert{background:linear-gradient(135deg,#fff7ed,#fef3c7)}.page.light .kids-advert{background:linear-gradient(135deg,#eef2ff,#fce7f3)}
+.page.light .youtube-advert-copy h2{color:#0f172a}.page.light .youtube-advert-copy p{color:#475569}
+@media(max-width:600px){.youtube-advert{align-items:flex-start;padding:20px;gap:14px}.youtube-advert-icon{flex-basis:56px;width:56px;height:56px;font-size:22px}.youtube-advert-copy h2{font-size:27px}.youtube-advert .buy-row .btn{width:100%;text-align:center;box-sizing:border-box}}

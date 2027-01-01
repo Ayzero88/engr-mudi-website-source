@@ -68,11 +68,30 @@ export default function PublicSite({ content, theme, onToggleTheme }) {
           <h1>Learn, Build &amp; Impact</h1>
           <p className="hero-tagline">Personalizing the code</p>
           <p className="brand-tag">{hero.brand_tag}</p>
-          <p>
-            <a className="shorts-link" href={hero.shorts_url} target="_blank" rel="noreferrer">
-              {hero.shorts_label} →
-            </a>
-          </p>
+          <article className="youtube-advert" aria-label="Engr. Mudi on YouTube">
+            <div className="youtube-advert-icon" aria-hidden="true">▶</div>
+            <div className="youtube-advert-copy">
+              <p className="youtube-advert-kicker">Engr. Mudi on YouTube</p>
+              <h2>Interview Diaries</h2>
+              <p>Short developer comedy from real work life. Watch the latest episode, then subscribe for more.</p>
+              <p className="buy-row">
+                <a className="btn youtube-advert-btn" href="https://youtube.com/shorts/ZE1T4l_4ePg" target="_blank" rel="noreferrer">Watch Interview Diaries</a>
+                <a className="btn secondary" href="https://www.youtube.com/@EngrMudi?sub_confirmation=1" target="_blank" rel="noreferrer">Subscribe on YouTube</a>
+              </p>
+            </div>
+          </article>
+          <article className="youtube-advert kids-advert" aria-label="Ed and El Kids on YouTube">
+            <div className="youtube-advert-icon kids-icon" aria-hidden="true">★</div>
+            <div className="youtube-advert-copy">
+              <p className="youtube-advert-kicker">For parents and little learners</p>
+              <h2>Ed &amp; El Kids</h2>
+              <p>Fun learning cartoons for ages 3 to 7. Counting, colours, shapes, simple maths, manners and short stories.</p>
+              <p className="buy-row">
+                <a className="btn kids-advert-btn" href="https://www.youtube.com/@EdAndElKids" target="_blank" rel="noreferrer">Watch Ed &amp; El Kids</a>
+                <a className="btn secondary" href="https://www.youtube.com/@EdAndElKids?sub_confirmation=1" target="_blank" rel="noreferrer">Subscribe for Kids Lessons</a>
+              </p>
+            </div>
+          </article>
           <p className="hero-sub">Software developer and author.</p>
         </section>
 
