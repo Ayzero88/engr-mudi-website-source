@@ -68,12 +68,12 @@ export default function PublicSite({ content, theme, onToggleTheme }) {
           <h1>Learn, Build &amp; Impact</h1>
           <p className="hero-tagline">Personalizing the code</p>
           <p className="brand-tag">{hero.brand_tag}</p>
-          <article className="youtube-advert" aria-label="Engr. Mudi on YouTube">
+          <article className="youtube-advert tech-comic-advert" aria-label="Tech Comic Relief by Engr. Mudi on YouTube">
             <div className="youtube-advert-icon" aria-hidden="true">▶</div>
             <div className="youtube-advert-copy">
               <p className="youtube-advert-kicker">Engr. Mudi on YouTube</p>
-              <h2>Developer Comedy &amp; Coding Shorts</h2>
-              <p>Developer comedy and coding Shorts from real work life, including Interview Diaries, Hello World and One Small Change. Watch, laugh and learn.</p>
+              <h2>Tech Comic Relief</h2>
+              <p>Tech comedy and coding Shorts from real work life, including Interview Diaries, Hello World and One Small Change. Watch, laugh and learn.</p>
               <p className="buy-row">
                 <a className="btn youtube-advert-btn" href="https://www.youtube.com/@EngrMudi/shorts" target="_blank" rel="noreferrer">Watch Shorts</a>
                 <a className="btn secondary" href="https://www.youtube.com/@EngrMudi?sub_confirmation=1" target="_blank" rel="noreferrer">Subscribe on YouTube</a>

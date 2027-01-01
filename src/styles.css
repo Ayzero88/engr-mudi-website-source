@@ -343,3 +343,12 @@ html, body { overflow-x: clip; }
 .page.light .youtube-advert{background:linear-gradient(135deg,#fff7ed,#fef3c7)}.page.light .kids-advert{background:linear-gradient(135deg,#eef2ff,#fce7f3)}
 .page.light .youtube-advert-copy h2{color:#0f172a}.page.light .youtube-advert-copy p{color:#475569}
 @media(max-width:600px){.youtube-advert{align-items:flex-start;padding:20px;gap:14px}.youtube-advert-icon{flex-basis:56px;width:56px;height:56px;font-size:22px}.youtube-advert-copy h2{font-size:27px}.youtube-advert .buy-row .btn{width:100%;text-align:center;box-sizing:border-box}}
+/* Tech Comic Relief polish */
+.tech-comic-advert{position:relative;overflow:hidden;background:radial-gradient(circle at 88% 12%,rgba(251,191,36,.32),transparent 34%),radial-gradient(circle at 8% 100%,rgba(220,38,38,.28),transparent 38%),linear-gradient(135deg,#172554,#111827 58%,#3b0764);border-color:rgba(251,191,36,.65);box-shadow:0 24px 55px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.14);transition:transform .25s ease,box-shadow .25s ease}
+.tech-comic-advert:hover{transform:translateY(-3px);box-shadow:0 30px 65px rgba(0,0,0,.45),0 0 0 1px rgba(251,191,36,.18),inset 0 1px 0 rgba(255,255,255,.16)}
+.tech-comic-advert .youtube-advert-icon{background:linear-gradient(145deg,#ef4444,#991b1b);border:3px solid rgba(255,255,255,.82);box-shadow:0 14px 30px rgba(220,38,38,.45),0 0 0 7px rgba(251,191,36,.16)}
+.tech-comic-advert .youtube-advert-copy h2{font-size:40px;letter-spacing:-.02em;background:linear-gradient(90deg,#fff,#fde68a 58%,#fca5a5);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.tech-comic-advert .youtube-advert-btn{box-shadow:0 10px 24px rgba(220,38,38,.38)}
+.page.light .tech-comic-advert{background:radial-gradient(circle at 88% 12%,rgba(251,191,36,.5),transparent 36%),linear-gradient(135deg,#fff7ed,#fef3c7 55%,#fce7f3)}
+.page.light .tech-comic-advert .youtube-advert-copy h2{background:linear-gradient(90deg,#111827,#b45309 58%,#be123c);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:600px){.tech-comic-advert .youtube-advert-copy h2{font-size:32px}}
