@@ -72,10 +72,10 @@ export default function PublicSite({ content, theme, onToggleTheme }) {
             <div className="youtube-advert-icon" aria-hidden="true">▶</div>
             <div className="youtube-advert-copy">
               <p className="youtube-advert-kicker">Engr. Mudi on YouTube</p>
-              <h2>Interview Diaries</h2>
-              <p>Short developer comedy from real work life. Watch the latest episode, then subscribe for more.</p>
+              <h2>Developer Comedy &amp; Coding Shorts</h2>
+              <p>Developer comedy and coding Shorts from real work life, including Interview Diaries, Hello World and One Small Change. Watch, laugh and learn.</p>
               <p className="buy-row">
-                <a className="btn youtube-advert-btn" href="https://youtube.com/shorts/ZE1T4l_4ePg" target="_blank" rel="noreferrer">Watch Interview Diaries</a>
+                <a className="btn youtube-advert-btn" href="https://www.youtube.com/@EngrMudi/shorts" target="_blank" rel="noreferrer">Watch Shorts</a>
                 <a className="btn secondary" href="https://www.youtube.com/@EngrMudi?sub_confirmation=1" target="_blank" rel="noreferrer">Subscribe on YouTube</a>
               </p>
             </div>
